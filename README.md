@@ -1,8 +1,8 @@
 # Kitchen-Only Sun — One-Line World Prediction for 2030
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--bryanphan--funniest--one--line--world--prediction--for--183889e0-blue)](https://make.fun)
-[![Owner](https://img.shields.io/badge/owner-GBNK619-black)](https://github.com/GBNK619)
-[![Repo](https://img.shields.io/badge/repo-world--prediction--2030--dec25-green)](https://github.com/GBNK619/world-prediction-2030-dec25)
+[![make.fun · u-bryanphan-funniest-one-line-world-prediction-for-183889e0](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
+[![rank](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/GBNK619/world-prediction-2030-dec25/rank.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
+[![reward](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/GBNK619/world-prediction-2030-dec25/reward.svg)](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-funniest-one-line-world-prediction-for-183889e0)
 
 A single funny, eerily plausible prediction about everyday life in 2030,
 written for the make.fun competition
@@ -26,4 +26,4 @@ prints it, with its character count, to the console.
 
 ---
 
-Built by Gideon (@GBNK619) for make.fun. MIT licensed — see `LICENSE`.
+Built by Gideon (@GBNK619) for [make.fun](https://make.fun/bounty/u-bryanphan-funniest-one-line-world-prediction-for-183889e0). MIT licensed — see `LICENSE`.
