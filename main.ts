@@ -7,8 +7,16 @@ import { dirname } from "node:path";
 const line =
   "By 2030, my 6-year-old will ask the house to dim the sun, and the house will reply that our subscription only covers the kitchen.";
 
+const LIMIT = 180;
+if (line.length > LIMIT) {
+  throw new Error(`Line is ${line.length} characters, over the ${LIMIT} limit`);
+}
+if (line.includes("\n")) {
+  throw new Error("Entry must be a single line");
+}
+
 const outputPath = "/output/entry.txt";
 mkdirSync(dirname(outputPath), { recursive: true });
 writeFileSync(outputPath, line + "\n", "utf8");
 console.log(line);
-console.log(`Characters: ${line.length}`);
+console.log(`Characters: ${line.length}/${LIMIT} (${LIMIT - line.length} to spare)`);

@@ -39,3 +39,13 @@
 
 The chosen line wins because its future is not a gadget but a pricing tier —
 the most 2030 thing imaginable.
+
+Validated locally before submission.
+
+## Revision note (25 Dec 2026)
+
+Revision pass kept the line exactly (129/180 characters). `main.ts` now
+names the 180 limit as a constant, throws if the line exceeds it or
+contains a newline, and reports headroom (`129/180 (51 to spare)`).
+Verified with `node main.ts` before, between, and after the two edits.
+No bundle/push/submit/commit in this pass.
